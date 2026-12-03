@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Team Behind GDG on Campus — Meet Our Speakers</title>
+  <meta name="description" content="Kenali para speaker GDG on Campus dan fokus mereka di bidang web development, AI, desain produk, dan pengelolaan produk." />
+  <meta name="theme-color" content="#202124" />
+
+  <!-- Open Graph (ganti url & gambar jika sudah online) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="The Team Behind GDG on Campus" />
+  <meta property="og:description" content="Build. Design. Lead. — The minds behind GDGoC." />
+  <meta property="og:image" content="assets/img/hero-banner.jpg" />
+
+  <!-- Favicon (dibuat dari logo chevron GDG) -->
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+
+  <!-- Fonts: Poppins (paling mirip Google Sans / Product Sans) + Roboto untuk body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- Skip link untuk aksesibilitas keyboard -->
+  <a class="skip-link" href="#team">Langsung ke tim</a>
+
+  <!-- ============================================================
+       HEADER / NAVBAR
+       ============================================================ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="GDG on Campus — kembali ke atas">
+        <!-- Logo resmi GDG on Campus -->
+        <img
+          src="gdgoc.png"
+          alt="Google Developer Group Universitas Negeri Surabaya"
+          class="brand-logo"
+          onerror="this.closest('.brand').classList.add('brand--fallback'); this.remove();"
+        />
+        <span class="brand-text">GDG <span class="on">on</span> Campus</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Navigasi utama">
+        <ul>
+          <li><a href="#hero" class="nav-link">Beranda</a></li>
+          <li><a href="#about" class="nav-link">Tentang</a></li>
+          <li><a href="#team" class="nav-link">Tim</a></li>
+          <li><a href="#footer" class="nav-link nav-link--cta">Join Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================================================
+         1. HERO SECTION
+         Background: assets/img/hero-banner.jpg (diturunkan dari logo
+         gdgoc.png — banner asli belum tersedia, ganti file ini bila ada)
+         ============================================================ -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true">
+        <!-- Gambar hero: TIDAK pakai loading="lazy" (LCP) -->
+        <img src="assets/img/hero-banner.jpg" alt="" fetchpriority="high" decoding="async" />
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow">
+            <span class="dot dot--blue"></span>
+            <span class="dot dot--red"></span>
+            <span class="dot dot--yellow"></span>
+            <span class="dot dot--green"></span>
+            GDG on Campus
+          </p>
+
+          <!-- Ganti judul utama di sini -->
+          <h1 class="hero__title" id="hero-title">
+            The Team Behind<br />
+            <span class="grad-text">GDG on Campus</span>
+          </h1>
+
+          <!-- Tagline inspiratif — edit bebas -->
+          <p class="hero__tagline">Build. Design. Lead. — The minds behind GDGoC.</p>
+
+          <p class="hero__subtitle">
+            Sekumpulan mahasiswa yang berbagi ilmu tentang Google technologies —
+            dari web &amp; AI, desain produk, sampai bisnis. Inilah wajah-wajah
+            di balik kelas dan event komunitas kami.
+          </p>
+
+          <!-- CTA utama: scroll ke section tim -->
+          <div class="hero__actions">
+            <a href="#team" class="btn btn--primary" aria-label="Lihat tim pemateri GDG on Campus">
+              Lihat Tim
+              <span class="btn__icon" aria-hidden="true">→</span>
+            </a>
+            <a href="#about" class="btn btn--ghost" aria-label="Kenali komunitas kami">
+              Tentang Kami
+            </a>
+          </div>
+
+          <!-- Statistik singkat — ganti angka di sini -->
+          <dl class="hero__stats">
+            <div><dt>8</dt><dd>Team Members</dd></div>
+            <div><dt>3</dt><dd>Fokus Keahlian</dd></div>
+            <div><dt>1</dt><dd>Komunitas</dd></div>
+          </dl>
+        </div>
+
+        <!-- Logo developer ditampilkan ringkas sebagai aksen hero -->
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__card">
+            <img src="gdeveloper.png" alt="" loading="lazy" decoding="async" />
+          </div>
+        </div>
+      </div>
+
+      <a href="#team" class="hero__scroll" aria-label="Scroll ke bagian tim">
+        <span aria-hidden="true">↓</span>
+      </a>
+    </section>
+
+    <!-- ============================================================
+         2. ABOUT SECTION
+         Logo GDG dipakai sebagai visual pendukung di kiri
+         ============================================================ -->
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="container about__grid">
+        <figure class="about__visual reveal">
+          <!-- cek ekstensi file gambar; versi web sudah dikonversi ke .png dari sumber asli -->
+          <div class="about__img-wrap">
+            <img
+              src="gdeveloper.png"
+              alt="Ilustrasi logo Google Developer berwarna biru, hijau, kuning, dan merah"
+              loading="lazy"
+              decoding="async"
+              onerror="this.closest('.about__img-wrap').classList.add('img-fallback'); this.remove();"
+            />
+          </div>
+          <figcaption class="about__caption">Powered by Google technologies</figcaption>
+        </figure>
+
+        <div class="about__copy reveal" data-delay="120">
+          <span class="eyebrow">Tentang Kami</span>
+          <h2 class="section__title" id="about-title">
+            Belajar bareng, <span class="grad-text">tumbuh bareng.</span>
+          </h2>
+          <p>
+            GDG on Campus adalah komunitas mahasiswa di bawah Google Developer Groups
+            yang mengadakan workshop, study jam, dan event teknologi.
+            Kami percaya belajar paling cepat terjadi saat dilakukan bersama.
+          </p>
+
+          <ul class="pillars" aria-label="Fokus keahlian dalam tim">
+            <li class="pillar pillar--hacker"><strong>Hacker</strong><span>Menulis kode &amp; membangun produk</span></li>
+            <li class="pillar pillar--hipster"><strong>Hipster</strong><span>Desain &amp; pengalaman pengguna</span></li>
+            <li class="pillar pillar--hustler"><strong>Hustler</strong><span>Strategi bisnis &amp; kolaborasi</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         3. TEAM / OUR SPEAKERS  — grid 8 kartu
+         Untuk menambah orang: duplikasi satu <article class="card">.
+         Untuk mengganti foto: ganti src di dalam .card__media.
+         Role badge otomatis berwarna lewat class di .badge--*
+         ============================================================ -->
+    <section class="team section section--muted" id="team" aria-labelledby="team-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow">Our Speakers</span>
+          <h2 class="section__title" id="team-title">Meet Our <span class="grad-text">Speakers</span></h2>
+          <p class="section__lead">
+            Delapan orang yang menyiapkan materi, mendesain, dan menjalankan
+            setiap sesi GDG on Campus.
+          </p>
+        </header>
+
+        <div class="team-grid">
+          <!-- ================= 01. Nizar ================= -->
+          <article class="card reveal card--leadership" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Lihat pengalaman Nizar Alif Ramadhan" data-experience="Mengelola materi dan kegiatan Academy agar anggota dapat belajar teknologi secara terarah." style="--accent: var(--google-blue)">
+            <div class="card__media">
+              <!-- cek ekstensi file nizar.jpp, mungkin seharusnya .jpg — versi web: assets/img/nizar.jpg -->
+              <img
+                src="assets/img/nizar.jpg"
+                alt="Foto Nizar Alif Ramadhan, Head of Academy"
+                loading="lazy"
+                decoding="async"
+                width="640" height="640"
+                data-name="Nizar Alif Ramadhan"
+                onerror="handleImgError(this)"
+              />
+            </div>
+            <div class="card__body">
+              <h3 class="card__name">Nizar Alif Ramadhan</h3>
+              <p class="card__role badge badge--leadership">Head of Academy</p>
+            </div>
+          </article>
+
+          <!-- ================= 02. Fatih ================= -->
+          <article class="card reveal card--leadership" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Lihat pengalaman Muhammad Abdee Nur Fatih" data-experience="Mendukung koordinasi materi dan jalannya program Academy." data-delay="60" style="--accent: var(--google-blue)">
+            <div class="card__media">
+              <img
+                src="assets/img/fatih.jpg"
+                alt="Foto Muhammad Abdee Nur Fatih, Vice Head of Academy"
+                loading="lazy"
+                decoding="async"
+                width="640" height="640"
+                data-name="Muhammad Abdee Nur Fatih"
+                onerror="handleImgError(this)"
+              />
+            </div>
+            <div class="card__body">
+              <h3 class="card__name">Muhammad Abdee Nur Fatih</h3>
+              <p class="card__role badge badge--leadership">Vice Head of Academy</p>
+            </div>
+          </article>
+
+          <!-- ================= 03. Thoriq ================= -->
+          <article class="card reveal card--hacker" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Lihat pengalaman M. Thoriq Dhiya Ul Haq" data-experience="Berfokus pada pengembangan web, mulai dari antarmuka hingga fitur produk digital." data-delay="120" style="--accent: var(--google-green)">
+            <div class="card__media">
+              <img
+                src="assets/img/thoriq.jpg"
+                alt="Foto M. Thoriq Dhiya Ul Haq, Hacker Web Development"
+                loading="lazy"
+                decoding="async"
+                width="640" height="640"
+                data-name="M. Thoriq Dhiya Ul Haq"
+                onerror="handleImgError(this)"
+              />
+            </div>
+            <div class="card__body">
+              <h3 class="card__name">M. Thoriq Dhiya Ul Haq</h3>
+              <p class="card__role badge badge--hacker">Hacker · Web Development</p>
+            </div>
+          </article>
+
+          <!-- ================= 04. Ivhan ================= -->
+          <article class="card reveal card--hacker" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Lihat pengalaman Ivhan Afika Prila" data-experience="Berfokus pada pengembangan web, mulai dari antarmuka hingga fitur produk digital." data-delay="180" style="--accent: var(--google-green)">
+            <div class="card__media">
+              <img
+                src="assets/img/ivhan.jpg"
+                alt="Foto Ivhan Afika Prila, Hacker Web Development"
+                loading="lazy"
+                decoding="async"
+                width="640" height="640"
+                data-name="Ivhan Afika Prila"
+                onerror="handleImgError(this)"
+              />
+            </div>
+            <div class="card__body">
+              <h3 class="card__name">Ivhan Afika Prila</h3>
+              <p class="card__role badge badge--hacker">Hacker · Web Development</p>
+            </div>
+          </article>
+
+          <!-- ================= 05. Sio ================= -->
+          <article class="card reveal card--hacker" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Lihat pengalaman Horasio Nissi Immanuel" data-experience="Mendalami kecerdasan buatan dan penerapannya untuk membangun solusi teknologi." style="--accent: var(--google-green)">
+            <div class="card__media">
+              <img
+                src="assets/img/sio.jpg"
+                alt="Foto Horasio Nissi Immanuel, Hacker Artificial Intelligence"
+                loading="lazy"
+                decoding="async"
+                width="640" height="640"
+                data-name="Horasio Nissi Immanuel"
+                onerror="handleImgError(this)"
+              />
+            </div>
+            <div class="card__body">
+              <h3 class="card__name">Horasio Nissi Immanuel</h3>
+              <p class="card__role badge badge--hacker">Hacker · Artificial Intelligence</p>
+            </div>
+          </article>
+
+          <!-- ================= 06. Smith ================= -->
+          <article class="card reveal card--hipster" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Lihat pengalaman M Fattah Rifqy Smith" data-experience="Berfokus pada UI/UX dan perancangan produk digital yang mudah digunakan." data-delay="60" style="--accent: var(--google-yellow)">
+            <div class="card__media">
+              <img
+                src="assets/img/smith.jpg"
+                alt="Foto M Fattah Rifqy Smith, Hipster UI/UX dan Product Design"
+                loading="lazy"
+                decoding="async"
+                width="640" height="640"
+                data-name="M Fattah Rifqy Smith"
+                onerror="handleImgError(this)"
+              />
+            </div>
+            <div class="card__body">
+              <h3 class="card__name">M Fattah Rifqy Smith</h3>
+              <p class="card__role badge badge--hipster">Hipster · UI/UX &amp; Product Design</p>
+            </div>
+          </article>
+
+          <!-- ================= 07. Syawa ================= -->
+          <article class="card reveal card--hipster" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Lihat pengalaman Syawailie Syaf Anhar" data-experience="Berfokus pada UI/UX dan perancangan produk digital yang mudah digunakan." data-delay="120" style="--accent: var(--google-yellow)">
+            <div class="card__media">
+              <img
+                src="assets/img/syawa.jpg"
+                alt="Foto Syawailie Syaf Anhar, Hipster UI/UX dan Product Design"
+                loading="lazy"
+                decoding="async"
+                width="640" height="640"
+                data-name="Syawailie Syaf Anhar"
+                onerror="handleImgError(this)"
+              />
+            </div>
+            <div class="card__body">
+              <h3 class="card__name">Syawailie Syaf Anhar</h3>
+              <p class="card__role badge badge--hipster">Hipster · UI/UX &amp; Product Design</p>
+            </div>
+          </article>
+
+          <!-- ================= 08. Kaka ================= -->
+          <article class="card reveal card--hustler" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Lihat pengalaman Bee Nayaka Athalah Muchamad" data-experience="Berfokus pada strategi bisnis dan pengelolaan produk digital." data-delay="180" style="--accent: var(--google-red)">
+            <div class="card__media">
+              <img
+                src="assets/img/kaka.jpg"
+                alt="Foto Bee Nayaka Athalah Muchamad, Hustler Business dan Product Management"
+                loading="lazy"
+                decoding="async"
+                width="640" height="640"
+                data-name="Bee Nayaka Athalah Muchamad"
+                onerror="handleImgError(this)"
+              />
+            </div>
+            <div class="card__body">
+              <h3 class="card__name">Bee Nayaka Athalah Muchamad</h3>
+              <p class="card__role badge badge--hustler">Hustler · Business &amp; Product Management</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5. CTA BAND (opsional, ganti link form / sosmed di bawah)
+         ============================================================ -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container cta-band__inner reveal">
+        <h2 id="cta-title">Siap belajar bareng kami?</h2>
+        <p>Ikuti workshop berikutnya dan jadi bagian dari GDG on Campus.</p>
+        <!-- Ganti href dengan link pendaftaran asli -->
+        <a href="#footer" class="btn btn--light" aria-label="Daftar sebagai anggota GDG on Campus">
+          Daftar Sekarang <span class="btn__icon" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       6. FOOTER
+       ============================================================ -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="gdgoc.png" alt="Google Developer Group Universitas Negeri Surabaya" class="footer-logo" loading="lazy"
+             onerror="this.remove()" />
+        <p class="footer-desc">
+          Google Developer Groups on Campus — komunitas mahasiswa untuk belajar,
+          berbagi, dan membangun bersama teknologi Google.
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Navigasi footer">
+        <h3>Navigasi</h3>
+        <ul>
+          <li><a href="#hero">Beranda</a></li>
+          <li><a href="#about">Tentang</a></li>
+          <li><a href="#team">Tim</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom__inner">
+        <p>&copy; <span id="year">2024</span> GDG on Campus. Made with <span aria-hidden="true">❤</span> by the team.</p>
+        <p class="footer-note">Google Developer Groups adalah program komunitas dari Google.</p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="speaker-dialog" aria-labelledby="speaker-dialog-name">
+    <div class="speaker-dialog__panel">
+      <button class="speaker-dialog__close" type="button" aria-label="Tutup popup">&times;</button>
+      <span class="eyebrow">Pengalaman</span>
+      <h2 id="speaker-dialog-name"></h2>
+      <p class="speaker-dialog__role"></p>
+      <p class="speaker-dialog__description"></p>
+    </div>
+  </dialog>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
